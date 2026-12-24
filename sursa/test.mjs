@@ -1,0 +1,20 @@
+// node sursa/test.mjs pagina…  →  încearcă demonstrațiile, figurile și lățimea pe telefon; pozele ajung în $POZE
+import { spawn } from 'child_process'; import { writeFileSync, mkdtempSync } from 'fs'; import { tmpdir } from 'os';
+const CH = process.env.CHROME ?? process.env.HOME + '/.cache/ms-playwright/chromium-1223/chrome-linux64/chrome', POZE = process.env.POZE;
+const p = spawn(CH, ['--headless=new', '--no-sandbox', '--remote-debugging-port=9377', '--user-data-dir=' + mkdtempSync(tmpdir() + '/t-'), 'about:blank'], { stdio: 'ignore' });
+const stai = ms => new Promise(r => setTimeout(r, ms)); let t; for (let i = 0; i < 60 && !t; i++) { await stai(200); try { t = (await (await fetch('http://127.0.0.1:9377/json')).json()).find(x => x.type === 'page'); } catch {} }
+const ws = new WebSocket(t.webSocketDebuggerUrl); await new Promise(r => ws.onopen = r); let id = 0, gata; const w = {}, err = [];
+ws.onmessage = m => { const d = JSON.parse(m.data); if (d.id) w[d.id](d.result ?? d); if (d.method === 'Runtime.exceptionThrown') err.push(d.params.exceptionDetails.exception?.description ?? d.params.exceptionDetails.text); if (d.method === 'Page.loadEventFired') gata?.(); };
+const c = (method, params = {}) => new Promise(r => { w[++id] = r; ws.send(JSON.stringify({ id, method, params })); }), ev = async e => (await c('Runtime.evaluate', { expression: e, returnByValue: true })).result?.value;
+await c('Page.enable'); await c('Runtime.enable'); const S = new URL('../site/', import.meta.url).href;
+const mergi = async (u, W) => { await c('Emulation.setDeviceMetricsOverride', { width: W, height: 900, deviceScaleFactor: 1, mobile: W < 500 }); const l = new Promise(r => gata = r); await c('Page.navigate', { url: S + u + '.html' }); await l; await stai(400); };
+const poza = async (sel, i, f) => { const r = JSON.parse(await ev(`(()=>{const r=document.querySelectorAll('${sel}')[${i}].getBoundingClientRect();return JSON.stringify([r.x,r.y+scrollY,r.width,r.height])})()`)); const s = await c('Page.captureScreenshot', { captureBeyondViewport: true, clip: { x: r[0], y: r[1], width: r[2], height: r[3], scale: 1 } }); writeFileSync(`${POZE}/${f}.png`, Buffer.from(s.data, 'base64')); };
+for (const n of process.argv.slice(2)) {
+  await mergi(n, 1280);
+  const d = await ev(`(()=>{const bad=[];const D=[...document.querySelectorAll('.demo')];D.forEach(d=>{const chk=t=>{if(/NaN|undefined|Infinity/.test(d.innerHTML))bad.push(d.id+' '+t)};chk('start');d.querySelectorAll('input[type=range]').forEach(i=>{const v=i.value;for(const x of [i.min,i.max,v]){i.value=x;i.dispatchEvent(new Event('input',{bubbles:true}));chk(i.id+x)}});d.querySelectorAll('select').forEach(i=>{const v=i.value;for(const x of [...i.options].map(o=>o.value).concat(v)){i.value=x;i.dispatchEvent(new Event('change',{bubbles:true}));chk(i.id+x)}});d.querySelectorAll('button').forEach(b=>{b.click();chk('buton')})});return D.length+' demonstrații '+bad.join('; ')})()`);
+  const f = await ev(`(()=>{const bad=[];const F=[...document.querySelectorAll('.figura svg')];F.forEach((s,k)=>{const R=s.getBoundingClientRect(),T=[...s.querySelectorAll('text')].map(t=>[t.textContent,t.getBoundingClientRect()]);T.forEach(([a,r],i)=>{if(r.left<R.left-1||r.right>R.right+1||r.top<R.top-1||r.bottom>R.bottom+1)bad.push(k+' iese: '+a);T.slice(i+1).forEach(([b,q])=>{const x=Math.min(r.right,q.right)-Math.max(r.left,q.left),y=Math.min(r.bottom,q.bottom)-Math.max(r.top,q.top);if(x>2&&y>5)bad.push(k+' suprapus: '+a+' | '+b)})})});return [F.length,bad]})()`);
+  if (POZE) for (let i = 0; i < f[0]; i++) await poza('.figura', i, `${n}-${i + 1}`);
+  await mergi(n, 390); const l = await ev(`document.documentElement.scrollWidth`), vin = l > 390 ? await ev(`[...document.querySelectorAll('main *')].filter(e=>e.getBoundingClientRect().right>392&&!e.closest('.tabel,.formula,pre,.desen,svg,.katex')).slice(0,5).map(e=>e.tagName+' '+e.textContent.slice(0,60)).join(' | ')`) : '';
+  console.log(n, d, '·', f[0], 'figuri', f[1].join('; '), '· telefon', l, vin);
+}
+console.log('erori', err); p.kill(); process.exit();

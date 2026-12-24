@@ -1,0 +1,192 @@
+[
+ {
+  "titlu": "Matematică",
+  "descriere": "Uneltele pe care se sprijină tot restul. Dacă nu știi derivate, începe aici.",
+  "parti": [
+   {
+    "slug": "calcul",
+    "nume": "Derivate, integrale și ecuații diferențiale",
+    "descriere": "Cum afli viteza într-o singură clipă, cum aduni infinit de multe felii și cum prezici ce urmează."
+   }
+  ]
+ },
+ {
+  "titlu": "Fizică",
+  "descriere": "De la curentul din priză până la energia din nucleu.",
+  "parti": [
+   {
+    "slug": "electricitate",
+    "nume": "Electricitate, magnetism și lumină",
+    "descriere": "De la sarcină și curent la motoare, transformatoare, ecuațiile lui Maxwell și de ce lumina e o undă electromagnetică."
+   },
+   {
+    "slug": "cuantica",
+    "nume": "Fizica cuantică",
+    "descriere": "Două fante, funcția de undă, efectul tunel, atomul de hidrogen, spinul și calculatorul cuantic."
+   },
+   {
+    "slug": "nucleara",
+    "nume": "Fizica nucleară",
+    "descriere": "De unde vine energia nucleului, cum se dezintegrează, cum merge un reactor și ce face radiația."
+   },
+   {
+    "slug": "relativitate",
+    "nume": "Relativitatea și GPS-ul",
+    "descriere": "De ce timpul curge diferit pe un satelit și cum îți află telefonul poziția."
+   }
+  ]
+ },
+ {
+  "titlu": "Chimie",
+  "descriere": "De ce se leagă atomii și ce se întâmplă când se despart.",
+  "parti": [
+   {
+    "slug": "atomi",
+    "nume": "Atomul și legăturile chimice",
+    "descriere": "Orbitali, tabelul periodic și motivul pentru care apa curge, iar diamantul zgârie sticla."
+   },
+   {
+    "slug": "reactii",
+    "nume": "Reacții chimice, energie și baterii",
+    "descriere": "Viteză, echilibru, pH și cum scoate o baterie curent dintr-o reacție."
+   }
+  ]
+ },
+ {
+  "titlu": "Biologie",
+  "descriere": "Chimia care se copiază singură.",
+  "parti": [
+   {
+    "slug": "adn",
+    "nume": "ADN-ul și celula",
+    "descriere": "Cum devine un șir de patru litere o proteină, cum apar mutațiile și de unde își ia celula energia."
+   }
+  ]
+ },
+ {
+  "titlu": "Electronică",
+  "descriere": "Cum faci materia să măsoare, să calculeze și să lumineze.",
+  "parti": [
+   {
+    "slug": "semiconductori",
+    "nume": "De la nisip la procesor",
+    "descriere": "Siliciu, diode, tranzistori, porți logice, un procesor mic și fabrica în care se face."
+   },
+   {
+    "slug": "senzori",
+    "nume": "Cum merg senzorii",
+    "descriere": "Cum devine o mărime din lume un număr în cod: encoder, giroscop, lidar, zgomot și filtrul Kalman."
+   },
+   {
+    "slug": "pixeli",
+    "nume": "Cum se face un pixel",
+    "descriere": "Drumul unei culori din memorie până la ochi, prin LCD și OLED, apoi înapoi prin camera foto."
+   }
+  ]
+ },
+ {
+  "titlu": "Calculatorul din interior",
+  "descriere": "O singură literă apăsată pe tastatură, urmărită prin toate cipurile laptopului.",
+  "parti": [
+   {
+    "slug": "placa",
+    "nume": "Placa de bază, electric",
+    "descriere": "Ce face fiecare cip, cum pornesc tensiunile una după alta și cum ajung 12 V să devină 1,2 V la zeci de amperi."
+   },
+   {
+    "slug": "procesor",
+    "nume": "Procesorul din interior",
+    "descriere": "Cum trece o instrucțiune prin procesor, de ce ghicește viitorul și de ce cache-ul contează mai mult decât gigahertzii."
+   },
+   {
+    "slug": "memorie",
+    "nume": "Unde stau datele în laptop",
+    "descriere": "De la litera A la electronii prinși în SSD, trecând prin RAM, pagini, blocuri și sistemul de fișiere."
+   },
+   {
+    "slug": "cod",
+    "nume": "De la cod la electroni",
+    "descriere": "Un rând de C devine instrucțiuni, biți, porți și curent. Tot aici, stiva, pointerii și de ce 0,1 + 0,2 nu dă 0,3."
+   },
+   {
+    "slug": "sistem",
+    "nume": "Pornirea și sistemul de operare",
+    "descriere": "Ce se întâmplă între tasta apăsată și litera de pe ecran și cum împart sute de programe același procesor."
+   },
+   {
+    "slug": "gpu",
+    "nume": "Placa video",
+    "descriere": "Triunghiuri, matrice, lumină și mii de nuclee care desenează un cadru în 16 milisecunde."
+   },
+   {
+    "slug": "energie",
+    "nume": "Curentul din laptop",
+    "descriere": "De la 230 V la tranzistor: încărcătorul, USB-C, bateria și căldura."
+   },
+   {
+    "slug": "internet",
+    "nume": "Internetul: drumul unui mesaj",
+    "descriere": "Pachete, rutere, fibră optică, Wi-Fi și de ce ping-ul nu scade oricât plătești."
+   }
+  ]
+ },
+ {
+  "titlu": "Inteligență artificială",
+  "descriere": "Înmulțiri, derivate și foarte multe date.",
+  "parti": [
+   {
+    "slug": "ai",
+    "nume": "Inteligența artificială din interior",
+    "descriere": "De la un neuron la un model de limbaj, cu antrenarea calculată de mână."
+   }
+  ]
+ },
+ {
+  "titlu": "Robotică FTC",
+  "descriere": "Matematica din spatele robotului, luată de la primul desen până la formula din cod.",
+  "parti": [
+   {
+    "slug": "swm",
+    "nume": "Tragerea din mers",
+    "descriere": "Cum nimerești goal-ul cu robotul în mișcare: predicția poziției, compunerea vitezelor, timpul de zbor, accelerația, tabelul de tragere și MPC, pe un singur exemplu."
+   }
+  ]
+ },
+ {
+  "titlu": "Crypto",
+  "descriere": "Cum au apărut ideile, ce matematică le ține în picioare, ce fac nodurile, cum merg altcoinurile și piața, și cum te ferești de înșelătorii.",
+  "nota": "Material educativ. Nu este sfat de investiții.",
+  "parti": [
+   {
+    "slug": "istorie",
+    "nume": "Istoria criptografiei",
+    "descriere": "De la cifrul lui Cezar la Enigma, cheia publică, banii digitali și calculatoarele cuantice. Fiecare idee apare din problema lăsată de cea dinainte."
+   },
+   {
+    "slug": "crypto",
+    "nume": "Matematica Bitcoin",
+    "descriere": "De la un singur bit la blocul minat: SHA-256, curbe eliptice, semnături, arborele Merkle, minarea și consensul, pe un singur exemplu calculat cap la cap."
+   },
+   {
+    "slug": "retea",
+    "nume": "Rețeaua și nodurile",
+    "descriere": "Ce fac nodurile, cum circulă o plată, ce conține un portofel, cum se schimbă regulile și cum merge Lightning."
+   },
+   {
+    "slug": "altcoin",
+    "nume": "Altcoinuri și contracte",
+    "descriere": "Cum se naște altă monedă, cum merg Ethereum, tokenurile, Proof of Stake, rețelele de nivel 2, monedele private și stablecoinurile."
+   },
+   {
+    "slug": "piata",
+    "nume": "Piața și DeFi",
+    "descriere": "De unde vine prețul, cum merg exchange-urile, rezervoarele de lichiditate, împrumuturile și levierul, și cum se propagă o prăbușire."
+   },
+   {
+    "slug": "scam",
+    "nume": "Înșelătorii și protecție",
+    "descriere": "Cum funcționează schemele Ponzi, rug pull-urile, phishingul și platformele false, după ce le recunoști și ce faci dacă ai fost înșelat."
+   }
+  ]
+ }
+]

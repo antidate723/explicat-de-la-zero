@@ -1,0 +1,10 @@
+{
+  "name": "explicat-de-la-zero",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node sursa/build.mjs",
+    "start": "npm run build && python3 -m http.server 8080 -d site"
+  },
+  "devDependencies": { "katex": "0.16.22", "marked": "15.0.12" }
+}

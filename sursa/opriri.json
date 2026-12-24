@@ -1,0 +1,98 @@
+[
+ {
+  "arta": "orbita",
+  "m": 53000000.0,
+  "nume": "Orbita GPS",
+  "marime": "53 de mii de km",
+  "text": "Ceasurile de aici merg cu 38 de microsecunde pe zi mai repede decât ale tale.",
+  "pagina": "relativitate"
+ },
+ {
+  "arta": "teren",
+  "m": 3.66,
+  "nume": "Terenul FTC",
+  "marime": "3,66 m",
+  "text": "Robotul trage din mers, iar bila păstrează viteza lui.",
+  "pagina": "swm"
+ },
+ {
+  "arta": "robot",
+  "m": 0.45,
+  "nume": "Robotul",
+  "marime": "45 cm",
+  "text": "Știe unde este doar din ce îi spun senzorii.",
+  "pagina": "senzori"
+ },
+ {
+  "arta": "baterie",
+  "m": 0.018,
+  "nume": "O celulă de baterie",
+  "marime": "18 mm",
+  "text": "Două folii rulate. Ionii trec prin ele, electronii ocolesc pe fir.",
+  "pagina": "reactii"
+ },
+ {
+  "arta": "pixel",
+  "m": 0.00025,
+  "nume": "Un pixel de monitor",
+  "marime": "0,25 mm",
+  "text": "Trei lumini mici. Ochiul le amestecă singur.",
+  "pagina": "pixeli"
+ },
+ {
+  "arta": "celula",
+  "m": 1.5e-05,
+  "nume": "O celulă",
+  "marime": "15 µm",
+  "text": "Are în ea vreo doi metri de ADN, împachetat.",
+  "pagina": "adn"
+ },
+ {
+  "arta": "unda",
+  "m": 5.5e-07,
+  "nume": "O undă de lumină verde",
+  "marime": "550 nm",
+  "text": "Un câmp electric și unul magnetic care se împing unul pe altul.",
+  "pagina": "electricitate"
+ },
+ {
+  "arta": "tranzistor",
+  "m": 5e-08,
+  "nume": "Un tranzistor",
+  "marime": "50 nm",
+  "text": "Un comutator fără piese în mișcare. Un procesor are miliarde.",
+  "pagina": "semiconductori"
+ },
+ {
+  "arta": "punct",
+  "m": 6e-09,
+  "nume": "Un punct cuantic",
+  "marime": "6 nm",
+  "text": "Un cristal atât de mic, încât mărimea îi alege culoarea.",
+  "pagina": "cuantica"
+ },
+ {
+  "arta": "adn",
+  "m": 2e-09,
+  "nume": "Dublul helix",
+  "marime": "2 nm",
+  "text": "Patru litere, scrise pe trepte.",
+  "pagina": "adn"
+ },
+ {
+  "arta": "atom",
+  "m": 1.06e-10,
+  "nume": "Atomul de hidrogen",
+  "marime": "0,1 nm",
+  "text": "Un nor de probabilitate cu un singur electron.",
+  "pagina": "atomi"
+ },
+ {
+  "arta": "nucleu",
+  "m": 9.2e-15,
+  "nume": "Nucleul de fier",
+  "marime": "9 fm",
+  "text": "Printre cele mai strâns legate nuclee care există.",
+  "pagina": "nucleara"
+ }
+]

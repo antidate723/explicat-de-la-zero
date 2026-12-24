@@ -1,0 +1,282 @@
+{
+ "avalansa": {
+  "titlu": "Încearcă: schimbă o literă",
+  "html": "<div class='campuri'><label for='av-a'>Primul text<input id='av-a' value='U0|B=200|A=299' autocomplete='off'></label><label for='av-b'>Al doilea text<input id='av-b' value='U0|B=300|A=299' autocomplete='off'></label></div><div id='av-out' aria-live='polite'></div>"
+ },
+ "curba": {
+  "titlu": "Încearcă: înmulțește punctul G",
+  "html": "<label class='glisor' for='cu-d'>Cheia privată d = <output id='cu-v' for='cu-d'>13</output><input id='cu-d' type='range' min='1' max='78' value='13'></label><div id='cu-out'></div><p id='cu-text' class='rezultat' aria-live='polite'></p>"
+ },
+ "semnatura": {
+  "titlu": "Încearcă: semnează, apoi strică mesajul",
+  "html": "<div class='campuri'><label for='se-m'>Mesajul semnat de Ana<input id='se-m' value='U0|B=200|A=299' autocomplete='off'></label><label for='se-p'>Mesajul primit de Bogdan<input id='se-p' value='U0|B=200|A=299' autocomplete='off'></label></div><div class='butoane'><button type='button' id='se-strica'>Schimbă suma lui Bogdan</button><button type='button' id='se-reset'>Pune mesajul la loc</button></div><div id='se-out' aria-live='polite'></div>"
+ },
+ "lant": {
+  "titlu": "Încearcă: modifică un bloc vechi",
+  "html": "<div id='la-out'></div><p id='la-stare' class='rezultat' aria-live='polite'></p><div class='butoane'><button type='button' id='la-strica'>Modifică blocul 1</button><button type='button' id='la-tot'>Minează tot ce e rupt</button></div>"
+ },
+ "cezar": {
+  "titlu": "Încearcă: mută alfabetul",
+  "html": "<div class='campuri'><label for='ce-t'>Mesajul Anei<input id='ce-t' value='DOUA MONEDE' autocomplete='off'></label></div><label class='glisor' for='ce-k'>Deplasare = <output id='ce-k-v' for='ce-k'>3</output><input id='ce-k' type='range' min='0' max='25' step='1' value='3'></label><div id='ce-out' aria-live='polite'></div>"
+ },
+ "schimb": {
+  "titlu": "Încearcă: faceți o cheie comună în văzul tuturor",
+  "html": "<label class='glisor' for='sc-a'>Secretul Anei a = <output id='sc-a-v' for='sc-a'>6</output><input id='sc-a' type='range' min='1' max='21' step='1' value='6'></label><label class='glisor' for='sc-b'>Secretul lui Bogdan b = <output id='sc-b-v' for='sc-b'>15</output><input id='sc-b' type='range' min='1' max='21' step='1' value='15'></label><div id='sc-out' aria-live='polite'></div>"
+ },
+ "retea": {
+  "titlu": "Încearcă: oprește noduri și trimite plata",
+  "html": "<p>Ana trimite plata nodului A. Bogdan urmărește nodul G. Apasă pe un nod din mijloc ca să îl oprești sau să îl pornești.</p><div id='re-out'></div><p id='re-stare' class='rezultat' aria-live='polite'></p><div class='butoane'><button type='button' id='re-pas'>Încă o rundă</button><button type='button' id='re-nou'>Ia-o de la capăt</button></div>"
+ },
+ "gaz": {
+  "titlu": "Încearcă: umple blocurile",
+  "html": "<label class='glisor' for='ga-p'>Cât de plin e fiecare bloc (%): <output id='ga-p-v' for='ga-p'>100</output><input id='ga-p' type='range' min='0' max='100' step='5' value='100'></label><label class='glisor' for='ga-n'>Câte blocuri la rând: <output id='ga-n-v' for='ga-n'>10</output><input id='ga-n' type='range' min='1' max='30' step='1' value='10'></label><div id='ga-out'></div><p id='ga-t' class='rezultat' aria-live='polite'></p>"
+ },
+ "amm": {
+  "titlu": "Încearcă: cumpără ETH din rezervor",
+  "html": "<label class='glisor' for='am-x'>USDC plătiți de Ana: <output id='am-x-v' for='am-x'>20000</output><input id='am-x' type='range' min='500' max='200000' step='500' value='20000'></label><div id='am-out'></div>"
+ },
+ "levier": {
+  "titlu": "Încearcă: mărește levierul",
+  "html": "<label class='glisor' for='le-l'>Levier: <output id='le-l-v' for='le-l'>10</output><input id='le-l' type='range' min='2' max='50' step='1' value='10'></label><label class='glisor' for='le-m'>Scăderea prețului (%): <output id='le-m-v' for='le-m'>5</output><input id='le-m' type='range' min='0' max='60' step='1' value='5'></label><div id='le-out' aria-live='polite'></div>"
+ },
+ "ponzi": {
+  "titlu": "Încearcă: ține schema în viață",
+  "html": "<label class='glisor' for='po-r'>Câștig promis pe lună (%): <output id='po-r-v' for='po-r'>20</output><input id='po-r' type='range' min='5' max='50' step='5' value='20'></label><label class='glisor' for='po-g'>Cu cât cresc înscrierile pe lună (%): <output id='po-g-v' for='po-g'>10</output><input id='po-g' type='range' min='0' max='60' step='5' value='10'></label><div id='po-out'></div><p id='po-t' class='rezultat' aria-live='polite'></p>"
+ },
+ "adrese": {
+  "titlu": "Încearcă: e aceeași adresă?",
+  "html": "<div id='ad-out'></div><div class='butoane'><button type='button' id='ad-da'>Sunt identice</button><button type='button' id='ad-nu'>Sunt diferite</button><button type='button' id='ad-alt'>Altă pereche</button></div><p id='ad-t' class='rezultat' aria-live='polite'></p>"
+ },
+ "swm": {
+  "titlu": "Încearcă: trage din mers",
+  "html": "<div class='campuri'><label class='glisor' for='sw-vx'>vx (in/s): <output id='sw-vx-v' for='sw-vx'>-20</output><input id='sw-vx' type='range' min='-40' max='40' step='1' value='-20'></label><label class='glisor' for='sw-vy'>vy (in/s): <output id='sw-vy-v' for='sw-vy'>10</output><input id='sw-vy' type='range' min='-40' max='40' step='1' value='10'></label><label class='glisor' for='sw-om'>omega (°/s): <output id='sw-om-v' for='sw-om'>45</output><input id='sw-om' type='range' min='-180' max='180' step='5' value='45'></label><label class='glisor' for='sw-ms'>latență (ms): <output id='sw-ms-v' for='sw-ms'>60</output><input id='sw-ms' type='range' min='0' max='200' step='5' value='60'></label></div><label class='bifa' for='sw-lat'><input id='sw-lat' type='checkbox' checked> Corectează latența (poziția și orientarea viitoare)</label><label class='bifa' for='sw-zb'><input id='sw-zb' type='checkbox' checked> Corectează zborul (ținta virtuală)</label><div id='sw-out'></div><p id='sw-t' class='rezultat' aria-live='polite'></p><div id='sw-date'></div><div class='butoane'><button type='button' id='sw-go'>Trage</button></div><p class='nota'>Vedere de sus, fără rezistența aerului, cu pivotul turelei în centrul robotului. Animația este încetinită de 2,5 ori.</p>"
+ },
+ "ordine": {
+  "titlu": "Încearcă: privește mai departe în viitor",
+  "html": "<p>Robotul merge cu 45 in/s și frânează până se oprește în 0,6 s. Frâna nu e constantă.</p><label class='glisor' for='or-h'>Cât de departe prezici (ms): <output id='or-h-v' for='or-h'>300</output><input id='or-h' type='range' min='0' max='600' step='10' value='300'></label><div id='or-out'></div>"
+ },
+ "tabel": {
+  "titlu": "Încearcă: citește din tabelul de tragere",
+  "html": "<label class='glisor' for='ta-d'>Distanța (in): <output id='ta-d-v' for='ta-d'>50</output><input id='ta-d' type='range' min='30' max='70' step='0.5' value='50'></label><div id='ta-out'></div><p id='ta-t' class='rezultat' aria-live='polite'></p>"
+ },
+ "mpc": {
+  "titlu": "Încearcă: alege planul turelei",
+  "html": "<label class='glisor' for='mp-v'>Viteza țintei (°/s): <output id='mp-v-v' for='mp-v'>40</output><input id='mp-v' type='range' min='-200' max='200' step='10' value='40'></label><div id='mp-out'></div><p id='mp-t' class='rezultat' aria-live='polite'></p>"
+ },
+ "panta": {
+  "titlu": "Încearcă: apropie cele două puncte",
+  "html": "<div data-d='panta'></div>"
+ },
+ "aria": {
+  "titlu": "Încearcă: taie aria în felii mai subțiri",
+  "html": "<div data-d='aria'></div>"
+ },
+ "euler": {
+  "titlu": "Încearcă: mărește pasul până se strică",
+  "html": "<div data-d='euler'></div>"
+ },
+ "camp": {
+  "titlu": "Încearcă: schimbă sarcinile",
+  "html": "<div data-d='camp'></div>"
+ },
+ "rc": {
+  "titlu": "Încearcă: încarcă un condensator",
+  "html": "<div data-d='rc'></div>"
+ },
+ "spectru": {
+  "titlu": "Încearcă: plimbă-te prin spectru",
+  "html": "<div data-d='spectru'></div>"
+ },
+ "fante": {
+  "titlu": "Încearcă: trimite fotonii unul câte unul",
+  "html": "<div data-d='fante'></div>"
+ },
+ "groapa": {
+  "titlu": "Încearcă: urcă nivelurile de energie",
+  "html": "<div data-d='groapa'></div>"
+ },
+ "tunel": {
+  "titlu": "Încearcă: treci prin zid",
+  "html": "<div data-d='tunel'></div>"
+ },
+ "dezintegrare": {
+  "titlu": "Încearcă: lasă nucleele să se dezintegreze",
+  "html": "<div data-d='dezintegrare'></div>"
+ },
+ "legatura": {
+  "titlu": "Încearcă: construiește un nucleu",
+  "html": "<div data-d='legatura'></div>"
+ },
+ "reactor": {
+  "titlu": "Încearcă: ține reactorul critic",
+  "html": "<div data-d='reactor'></div>"
+ },
+ "ceas": {
+  "titlu": "Încearcă: mărește viteza navei",
+  "html": "<div data-d='ceas'></div>"
+ },
+ "gps": {
+  "titlu": "Încearcă: mută satelitul",
+  "html": "<div data-d='gps'></div>"
+ },
+ "orbital": {
+  "titlu": "Încearcă: uită-te la norul electronului",
+  "html": "<div data-d='orbital'></div>"
+ },
+ "electroni": {
+  "titlu": "Încearcă: alege un element",
+  "html": "<div data-d='electroni'></div>"
+ },
+ "legatura2": {
+  "titlu": "Încearcă: apropie doi atomi",
+  "html": "<div data-d='legatura2'></div>"
+ },
+ "arrhenius": {
+  "titlu": "Încearcă: încălzește reacția",
+  "html": "<div data-d='arrhenius'></div>"
+ },
+ "echilibru": {
+  "titlu": "Încearcă: schimbă vitezele",
+  "html": "<div data-d='echilibru'></div>"
+ },
+ "titrare": {
+  "titlu": "Încearcă: toarnă baza",
+  "html": "<div data-d='titrare'></div>"
+ },
+ "dioda": {
+  "titlu": "Încearcă: deschide dioda",
+  "html": "<div data-d='dioda'></div>"
+ },
+ "mosfet": {
+  "titlu": "Încearcă: deschide canalul",
+  "html": "<div data-d='mosfet'></div>"
+ },
+ "sumator": {
+  "titlu": "Încearcă: adună în binar",
+  "html": "<div data-d='sumator'></div>"
+ },
+ "ecou": {
+  "titlu": "Încearcă: măsoară cu sunet și cu lumină",
+  "html": "<div data-d='ecou'></div>"
+ },
+ "adc": {
+  "titlu": "Încearcă: strică semnalul",
+  "html": "<div data-d='adc'></div>"
+ },
+ "filtru": {
+  "titlu": "Încearcă: combină doi senzori",
+  "html": "<div data-d='filtru'></div>"
+ },
+ "subpixel": {
+  "titlu": "Încearcă: compune o culoare",
+  "html": "<div data-d='subpixel'></div>"
+ },
+ "malus": {
+  "titlu": "Încearcă: rotește polarizorul",
+  "html": "<div data-d='malus'></div>"
+ },
+ "bayer": {
+  "titlu": "Încearcă: fotografiază printr-un mozaic",
+  "html": "<div data-d='bayer'></div>"
+ },
+ "neuron": {
+  "titlu": "Încearcă: învață-l poarta ȘI",
+  "html": "<div data-d='neuron'></div>"
+ },
+ "gradient": {
+  "titlu": "Încearcă: coboară panta",
+  "html": "<div data-d='gradient'></div>"
+ },
+ "softmax": {
+  "titlu": "Încearcă: schimbă temperatura",
+  "html": "<div data-d='softmax'></div>"
+ },
+ "codon": {
+  "titlu": "Încearcă: provoacă o mutație",
+  "html": "<div data-d='codon'></div>"
+ },
+ "pcr": {
+  "titlu": "Încearcă: înmulțește ADN-ul",
+  "html": "<div data-d='pcr'></div>"
+ },
+ "banda": {
+  "titlu": "Încearcă: strică ritmul benzii",
+  "html": "<div data-d='banda'></div>"
+ },
+ "cache": {
+  "titlu": "Încearcă: plimbă-te altfel prin aceeași matrice",
+  "html": "<div data-d='cache'></div>"
+ },
+ "predictor": {
+  "titlu": "Încearcă: ghicește saltul",
+  "html": "<div data-d='predictor'></div>"
+ },
+ "litera": {
+  "titlu": "Încearcă: transformă text în biți",
+  "html": "<div data-d='litera'></div>"
+ },
+ "dram": {
+  "titlu": "Încearcă: deschide un rând de memorie",
+  "html": "<div data-d='dram'></div>"
+ },
+ "ssd": {
+  "titlu": "Încearcă: rescrie până se umple SSD-ul",
+  "html": "<div data-d='ssd'></div>"
+ },
+ "buck": {
+  "titlu": "Încearcă: coboară 12 V la 1,2 V",
+  "html": "<div data-d='buck'></div>"
+ },
+ "reflexie": {
+  "titlu": "Încearcă: schimbă capătul firului",
+  "html": "<div data-d='reflexie'></div>"
+ },
+ "butonul": {
+  "titlu": "Încearcă: pornește laptopul pas cu pas",
+  "html": "<div data-d='butonul'></div>"
+ },
+ "masina": {
+  "titlu": "Încearcă: fii tu procesorul",
+  "html": "<div data-d='masina'></div>"
+ },
+ "stiva": {
+  "titlu": "Încearcă: urcă și coboară pe stivă",
+  "html": "<div data-d='stiva'></div>"
+ },
+ "float32": {
+  "titlu": "Încearcă: vezi ce rămâne din 0,1",
+  "html": "<div data-d='float32'></div>"
+ },
+ "pagini": {
+  "titlu": "Încearcă: tradu o adresă",
+  "html": "<div data-d='pagini'></div>"
+ },
+ "planificator": {
+  "titlu": "Încearcă: împarte procesorul",
+  "html": "<div data-d='planificator'></div>"
+ },
+ "raster": {
+  "titlu": "Încearcă: transformă triunghiul în pixeli",
+  "html": "<div data-d='raster'></div>"
+ },
+ "amdahl": {
+  "titlu": "Încearcă: adaugă nuclee",
+  "html": "<div data-d='amdahl'></div>"
+ },
+ "cccv": {
+  "titlu": "Încearcă: încarcă o celulă",
+  "html": "<div data-d='cccv'></div>"
+ },
+ "termic": {
+  "titlu": "Încearcă: încinge procesorul",
+  "html": "<div data-d='termic'></div>"
+ },
+ "qam": {
+  "titlu": "Încearcă: strecoară biții prin zgomot",
+  "html": "<div data-d='qam'></div>"
+ },
+ "fereastra": {
+  "titlu": "Încearcă: umple cablul",
+  "html": "<div data-d='fereastra'></div>"
+ }
+}
